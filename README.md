@@ -516,35 +516,10 @@ Built with these amazing open-source projects:
 
 ---
 
-## 📧 Support
-
-- **Issues**: [GitHub Issues](https://github.com/your-org/InterviewLens/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-org/InterviewLens/discussions)
-- **Email**: support@your-domain.com
-
----
-
-## 🗺️ Roadmap
-
-### Planned Features
-
-- [ ] Mobile app (React Native)
-- [ ] Multiple language support
-- [ ] Practice mode (no AI analysis)
-- [ ] Team/organization features
-- [ ] Interview scheduling
-- [ ] Screen sharing for technical interviews
-- [ ] Code editor integration
-- [ ] Comparison with industry benchmarks
-- [ ] Export reports to PDF
-- [ ] Social sharing features
-
----
-
 ## ⭐ Star History
 
 If you find InterviewLens useful, please consider giving it a star!
 
 ---
 
-**Made with ❤️ by the InterviewLens Team**
+**Made with ❤️ by kaushtubhtiwarigit**
